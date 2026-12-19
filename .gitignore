@@ -1,0 +1,16 @@
+# Keil MDK build output
+MDK-ARM/Line following robot v2/
+*.o
+*.d
+*.axf
+*.map
+*.lst
+*.htm
+*.lnp
+*.dep
+*.crf
+*.bak
+
+# Keil per-user settings
+*.uvguix.*
+*.uvoptx.bak
